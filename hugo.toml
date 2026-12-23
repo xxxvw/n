@@ -7,12 +7,12 @@ theme = "hugo-webstack"
 disablePathToLower = true
 
 #页脚：作者名字
-copyright = "oulh"
+copyright = "xxxvw"
 
 #网站信息，不显示，仅供搜索引擎参考
 [params]
-  keywords = "网址导航,webstack,hugo"
-  description = "Webstack Hugo版主题,网址导航"
+  keywords = "网址导航"
+  description = "网址导航"
 
 #是否开启搜索栏，true开启，false关闭
 [params.search]
@@ -32,7 +32,7 @@ copyright = "oulh"
 #桌面端右上角code按钮
 [params.github]
   enable = true #true显示 false隐藏
-  url = "https://github.com/oulh/nav"
+  url = "https://github.com/xxxvw/n"
   
 [permalinks]  
   404 = "/404.html"
