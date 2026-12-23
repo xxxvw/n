@@ -5,14 +5,14 @@ name = "hugo-webstack"
 license = "MIT"
 licenselink = "https://github.com/oulh/hugo-webstack/blob/master/LICENSE"
 description = "a theme for website navigation, it's based on webstack. "
-homepage = "https://oulh.github.io/nav/"
+homepage = "https://xxxvw.github.io/n/"
 tags = ["url", "navigation", "webstack"]
 features = ["minimalism", "simple"]
 min_version = "0.116.1"
 
 [author]
-  name = "oulh"
-  homepage = "https://oulh.github.io/nav/"
+  name = "xxxvw"
+  homepage = "https://xxxvw.github.io/n/"
 
 # If porting an existing theme
 [original]
